@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mind Maze - Memory Match Game</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="game-container">
+    <h1>🧠 Mind Maze</h1>
+    <p class="subtitle">Memory Matching Game</p>
+
+    <div class="stats-bar">
+      <div class="stat">
+        <span class="stat-label">Level</span>
+        <span id="level" class="stat-value">1</span>
+      </div>
+      <div class="stat">
+        <span class="stat-label">Score</span>
+        <span id="score" class="stat-value">0</span>
+      </div>
+      <div class="stat">
+        <span class="stat-label">Time</span>
+        <span id="timer" class="stat-value">00:00</span>
+      </div>
+      <div class="stat">
+        <span class="stat-label">Moves</span>
+        <span id="moves" class="stat-value">0</span>
+      </div>
+    </div>
+
+    <div id="game-board" class="game-board"></div>
+
+    <div class="controls">
+      <button id="restart-btn">Restart Level</button>
+    </div>
+  </div>
+
+  <!-- Win Modal -->
+  <div id="win-modal" class="modal hidden">
+    <div class="modal-content">
+      <h2>🎉 Level Complete!</h2>
+      <p id="win-stats"></p>
+      <button id="next-level-btn">Next Level</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
